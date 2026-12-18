@@ -1,4 +1,6 @@
 @php
+	$cellDisplayLimit = 50;
+
 	/** تبدیل ستون اکسل (A, AC, ...) به عدد */
 	function excelColumnToNumber($column)
 	{
@@ -146,6 +148,10 @@
 								$cell = $grid[$row][$col] ?? null;
 								$rowspan = (int)($cell->row_span ?? 1);
 								$colspan = (int)($cell->col_span ?? 1);
+				$cellText = (string) ($cell?->RealValue ?? '');
+				$displayText = mb_strlen($cellText, 'UTF-8') > $cellDisplayLimit
+					? mb_substr($cellText, 0, $cellDisplayLimit - 1, 'UTF-8') . '…'
+					: $cellText;
 
 								for ($r = 0; $r < $rowspan; $r++) {
 									for ($c = 0; $c < $colspan; $c++) {
@@ -159,7 +165,7 @@
 								}
 							@endphp
 
-							<td rowspan="{{ $rowspan }}" colspan="{{ $colspan }}">{{$cell?->RealValue}}</td>
+							<td rowspan="{{ $rowspan }}" colspan="{{ $colspan }}">{{ $displayText }}</td>
 						@endfor
 					</tr>
 				@endfor

@@ -16,7 +16,7 @@
     "src": "node_modules/@fortawesome/fontawesome-free/webfonts/fa-v4compatibility.woff2"
   },
   "resources/css/app.css": {
-    "file": "assets/app-CE6ijyu9.css",
+    "file": "assets/app-DTCMwMC0.css",
     "name": "app",
     "names": [
       "app.css"
@@ -31,9 +31,21 @@
     ]
   },
   "resources/js/app.js": {
-    "file": "assets/app-DASXKhtm.js",
+    "file": "assets/app-DhRUoGsY.js",
     "name": "app",
     "src": "resources/js/app.js",
-    "isEntry": true
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/pages/chart-dashboard.js"
+    ]
+  },
+  "resources/js/pages/chart-dashboard.js": {
+    "file": "assets/chart-dashboard-WSHWmVCX.js",
+    "name": "chart-dashboard",
+    "src": "resources/js/pages/chart-dashboard.js",
+    "isDynamicEntry": true,
+    "css": [
+      "assets/chart-dashboard-BWRtWJcH.css"
+    ]
   }
 }

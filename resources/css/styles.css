@@ -385,3 +385,32 @@ h2::after {
 ::-webkit-scrollbar-thumb:hover {
 	background : #5A1DB0;
 	}
+
+/* Responsive RTL application shell */
+html, body { width: 100%; max-width: 100%; overflow-x: hidden; direction: rtl; }
+body { text-align: right; }
+.main-content { min-width: 0; width: 100%; }
+.sidebar { flex: 0 0 260px; }
+.sidebar img { display: block; max-width: 100%; height: auto; }
+.main-content table { max-width: 100%; }
+.table-responsive, .dataTables_wrapper { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 768px) {
+  .d-flex { flex-direction: column; }
+  .sidebar { width: 100%; min-height: 0; flex: 0 0 auto; padding: .65rem .85rem !important; }
+  .sidebar h4 { margin: 0 0 .65rem; padding: 0 0 .65rem; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .sidebar h4 img { width: auto !important; max-width: 148px; max-height: 46px; margin-inline: auto; object-fit: contain; }
+  .sidebar .nav { flex-direction: row !important; justify-content: flex-start; }
+  .sidebar .nav-link { padding: .55rem .85rem; margin: 0; font-size: .85rem; }
+  .sidebar .nav-link:hover { transform: none; }
+  .main-content { width: 100%; min-height: calc(100vh - 100px); padding: 1rem .85rem; }
+  .main-content .container, .main-content .container-fluid { padding-inline: 0; }
+  .card-body { padding: 1.15rem; }
+  h2 { font-size: 1.35rem; margin-bottom: 1.25rem; }
+  .btn, .btn-lg { max-width: 100%; white-space: normal; }
+}
+@media (max-width: 420px) {
+  .main-content { padding: .85rem .65rem; }
+  .sidebar h4 img { max-width: 124px; max-height: 40px; }
+  .sidebar .nav-link { padding: .5rem .7rem; font-size: .8rem; }
+  .card-body { padding: .9rem; }
+}

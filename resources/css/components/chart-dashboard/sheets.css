@@ -1,0 +1,26 @@
+/* Sheet table component. */
+#sheetsSection { display: none; width: 100%; min-width: 0; margin-top: 26px; padding: 0; }
+.section-divider { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.section-divider h2 { color: var(--dashboard-text); font-size: 17px; font-weight: 800; white-space: nowrap; }
+.section-divider::after { flex: 1; height: 1px; background: var(--dashboard-border); content: ''; }
+.sheet-wrapper { max-width: 100%; margin-bottom: 20px; overflow: hidden; border: 1px solid var(--dashboard-border); border-radius: var(--dashboard-radius); background: var(--dashboard-surface); }
+.sheet-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 20px; border-bottom: 1px solid var(--dashboard-border); background: var(--dashboard-surface-raised); }
+.sheet-name { color: var(--dashboard-text); font-size: 13px; font-weight: 700; }
+.sheet-index { color: var(--dashboard-muted); font-size: 11px; }
+.table-scroll { width: 100%; max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+table.excel-grid { width: 100%; min-width: max-content; border-collapse: collapse; background: var(--dashboard-surface); direction: rtl; }
+table.excel-grid td {
+    min-width: 90px;
+    padding: 7px 11px;
+    border: 1px solid rgba(255, 255, 255, .055);
+    color: var(--dashboard-text);
+    font-size: 12px;
+    line-height: 1.55;
+    text-align: right;
+    vertical-align: middle;
+    white-space: pre-wrap;
+    direction: rtl;
+}
+table.excel-grid tr:nth-child(even) td { background: rgba(255, 255, 255, .025); }
+table.excel-grid tr:hover td { background: rgba(88, 166, 255, .06); }
+.sheet-footer { padding: 8px 20px; border-top: 1px solid var(--dashboard-border); color: var(--dashboard-muted); font-size: 11px; text-align: left; }

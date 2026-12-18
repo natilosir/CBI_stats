@@ -1,0 +1,48 @@
+/* Period selector component. */
+.period-panel {
+    margin-bottom: 24px;
+    padding: 20px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: var(--dashboard-radius);
+    background: linear-gradient(135deg, rgba(24, 39, 66, .96), rgba(17, 26, 45, .96));
+}
+.period-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.period-heading h3 { color: var(--dashboard-text); font-size: 15px; font-weight: 800; }
+.period-heading p { margin-top: 5px; color: var(--dashboard-muted); font-size: 11px; line-height: 1.8; }
+.period-summary {
+    flex: 0 0 auto;
+    padding: 7px 11px;
+    border: 1px solid rgba(96, 165, 250, .18);
+    border-radius: 999px;
+    background: rgba(59, 130, 246, .1);
+    color: #93c5fd;
+    font-size: 11px;
+}
+.period-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 12px; align-items: end; }
+.period-controls label { display: flex; flex-direction: column; gap: 7px; min-width: 0; color: #c5d2e5; font-size: 11px; font-weight: 700; }
+.period-controls select {
+    width: 100%;
+    min-width: 0;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid rgba(148, 163, 184, .22);
+    border-radius: 10px;
+    outline: 0;
+    background: #0b1324;
+    color: var(--dashboard-text);
+    direction: rtl;
+    font: inherit;
+}
+.period-controls select:focus { border-color: var(--dashboard-accent); box-shadow: 0 0 0 3px rgba(96, 165, 250, .12); }
+.period-controls select:disabled, .period-apply:disabled { opacity: .5; cursor: not-allowed; }
+.period-apply { height: 43px; }
+.period-month-heading {
+    margin: 24px 0 12px;
+    padding: 11px 14px;
+    border-right: 3px solid var(--dashboard-accent);
+    border-radius: 8px;
+    background: rgba(59, 130, 246, .08);
+    color: var(--dashboard-text);
+    font-size: 13px;
+    font-weight: 800;
+}

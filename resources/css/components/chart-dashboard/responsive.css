@@ -1,0 +1,59 @@
+/* Responsive rules for all dashboard components. */
+@media (max-width: 900px) {
+    .top-inner { flex-wrap: wrap; gap: 16px; }
+    .brand { min-width: 170px; }
+    .search-panel { flex-basis: 100%; max-width: none; }
+    .page-shell { padding: 24px 22px 48px; }
+    .period-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .period-controls label:nth-child(3) { grid-column: 1 / -1; }
+    .period-apply { width: 100%; }
+}
+@media (max-width: 600px) {
+    .top-bar { padding: 14px; }
+    .top-inner { flex-direction: column; align-items: stretch; gap: 14px; }
+    .brand { width: 100%; min-width: 0; }
+    .brand-kicker { font-size: 9px; letter-spacing: 1.2px; }
+    .brand h1 { font-size: 17px; }
+    .brand p { font-size: 11px; }
+    .search-panel { width: 100%; flex: none; }
+    .search-label { font-size: 11px; }
+    .search-wrap { gap: 6px; padding: 5px; }
+    .search-wrap input { padding: 11px 9px; font-size: 12px; }
+    .btn { padding: 10px 13px; font-size: 12px; }
+    .page-shell { padding: 20px 12px 36px; }
+    .page-intro { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 16px; }
+    .page-intro h2 { font-size: 17px; }
+    .page-intro p { font-size: 11px; }
+    .live-pill { padding: 6px 10px; font-size: 10px; }
+    #statusBar { min-height: 130px; margin: 18px auto; padding: 34px 14px; font-size: 12px; }
+    #resultTitle { margin: 16px 0 14px; padding: 13px; font-size: 14px; }
+    #resultTitle small { font-size: 10px; }
+    #chartsContainer { gap: 14px; }
+    .chart-header { gap: 8px; padding: 12px 13px 10px; }
+    .chart-header h3 { font-size: 12px; }
+    .chart-dot { width: 8px; height: 8px; flex-basis: 8px; }
+    .chart-badge { padding: 3px 7px; font-size: 9px; }
+    .chart-body { padding: 10px 7px; }
+    .period-panel { margin-bottom: 18px; padding: 14px; }
+    .period-heading { flex-direction: column; align-items: flex-start; }
+    .period-controls { grid-template-columns: 1fr 1fr; }
+    .period-controls label:nth-child(3) { grid-column: 1 / -1; }
+    .period-apply { width: 100%; }
+    .section-divider { margin-bottom: 14px; }
+    .section-divider h2 { font-size: 14px; }
+    .sheet-top { padding: 11px 12px; }
+    .sheet-name { font-size: 11px; }
+    .sheet-index { font-size: 10px; }
+    table.excel-grid td { min-width: 76px; padding: 6px 8px; font-size: 10px; }
+    .sheet-footer { padding: 8px 12px; font-size: 10px; }
+}
+@media (max-width: 380px) {
+    .period-controls { grid-template-columns: 1fr; }
+    .period-controls label:nth-child(3) { grid-column: auto; }
+    .brand h1 { font-size: 15px; }
+    .search-wrap input { font-size: 11px; }
+    .btn { padding: 9px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
